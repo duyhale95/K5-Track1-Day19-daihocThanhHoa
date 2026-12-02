@@ -105,7 +105,7 @@ function noteCard(n) {
   if (n.kind === "shot") {
     body = `<div class="shot"><div class="shot-h">${esc(n.chat)}</div><div class="bubble"><b>${esc(n.sender)}:</b> ${esc(n.text)}</div></div>`;
   } else if (n.kind === "voice") {
-    body = `<div class="voice">▶︎ ━━━━━━━━ 0:12</div><div class="ntext">${esc(n.text)}</div>`;
+    body = `<div class="voice"><span class="voice-play">▶</span><span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="voice-dur">0:12</span></div><div class="ntext">${esc(n.text)}</div>`;
   } else {
     body = `<div class="ntext">${esc(n.text)}</div>`;
   }
@@ -265,6 +265,7 @@ function sheetModal() {
   }
   const field = (f, label, ph) => `<label class="fl">${label}<input id="f_sheet_${f}" value="${esc(sh[f])}" placeholder="${ph}"></label>`;
   return `<div class="overlay"><div class="sheet">
+    <div class="sheet-handle"></div>
     <div class="schead"><h2>${n ? "Biến thành việc" : "Thêm việc thủ công"}</h2><button class="link" data-act="closeSheet">Đóng</button></div>
     ${n ? `<div class="quote"><div class="qmeta">${n.icon} ${esc(n.src)} · ${n.time}</div>“${esc(n.text)}”</div>` : ""}
     ${aiBlock}
@@ -280,6 +281,7 @@ function editModal() {
   const e = S.edit;
   const field = (f, label) => `<label class="fl">${label}<input id="f_edit_${f}" value="${esc(e[f])}"></label>`;
   return `<div class="overlay"><div class="sheet">
+    <div class="sheet-handle"></div>
     <div class="schead"><h2>Sửa việc</h2><button class="link" data-act="closeEdit">Đóng</button></div>
     ${field("title", "Việc cần làm")}${field("due", "Hạn")}${field("remind", "Nhắc lúc")}${field("info", "Thông tin kèm (link, địa chỉ…)")}
     <div class="ctl"><button class="btn" data-act="saveEdit">Lưu</button><button class="btn ghost" data-act="closeEdit">Huỷ</button></div>
@@ -295,6 +297,7 @@ function toastEl() {
 function hub() {
   const done = doneSet();
   return `<div class="hub">
+    <div class="eyebrow">Track 1 · Day 19 · Case 5</div>
     <h1>Thử nghiệm 3 phương án: Gom việc từ ghi chú</h1>
     <div class="taskbox"><b>Nhiệm vụ (giống nhau ở cả 3 phương án)</b><br>
       Hôm nay là Thứ Tư 02/12, bây giờ là 21:00. Trong ngày bạn đã ghi vội vài thứ vào ứng dụng ghi chú.
@@ -332,8 +335,13 @@ function render() {
       <button class="btn wide ghost" data-act="home">⌂ Về trang chọn phương án</button>
     </aside>
     <div class="phone">
-      <div class="statusbar">${NOW_LABEL}</div>
+      <div class="statusbar">
+        <span class="sb-time">${NOW_LABEL}</span>
+        <span class="sb-island" aria-hidden="true"></span>
+        <span class="sb-icons">84%</span>
+      </div>
       <div class="screen">${scr}</div>
+      <div class="homebar" aria-hidden="true"></div>
       ${S.sheet ? sheetModal() : ""}${S.edit ? editModal() : ""}${S.toast ? toastEl() : ""}
     </div>
     ${FAC ? facPanel() : ""}
