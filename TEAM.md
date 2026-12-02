@@ -1,0 +1,13 @@
+# Thông tin nhóm · Lab Ngày 19
+
+- **Tên nhóm:** `daihocThanhHoa`
+- **Case:** Case 5 — Ghi chú: Gom việc từ ghi chú *(giữ nguyên từ ngày 17)*
+- **Repo ngày 17:** https://github.com/duyhale95/K5-Track1_Day17_daihocThanhHoa
+
+## Thành viên nhóm
+
+| STT | Họ và tên | Mã học viên | Option phụ trách (Chặng 4) | Tester (người đã phỏng vấn ở ngày 17) | Phiếu ghi phiên thử |
+|---|---|---|---|---|---|
+| 1 | Hà Lê Duy | `2A202603851` | ……… | `2A202603739` | [prototype-feedback-2A202603851.md](prototype-feedback-2A202603851.md) |
+| 2 | Bùi Quang Hiếu | `2A202603639` | ……… | ……… | [prototype-feedback-2A202603639.md](prototype-feedback-2A202603639.md) |
+| 3 | Nguyễn Thiên Bảo | `2A202603861` | ……… | `2A202603815` | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
