@@ -43,7 +43,7 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 ## 4. Đóng góp của từng thành viên
 
 ### Hà Lê Duy (`2A202603851`)
-- **Option phụ trách:** Dựng trọn bộ micro-prototype HTML/CSS/JS cho cả 3 phương án **A, B, C** ([prototype/](prototype/)) và tài liệu điều phối [prototype-link.md](prototype-link.md) (luân phiên `?order=`, ghi chú ẩn `?facilitator=1`, bật GitHub Pages).
+- **Option phụ trách:** Cải tiến bộ micro-prototype HTML/CSS/JS cho cả 3 phương án **A, B, C** ([prototype/](prototype/)) và tài liệu điều phối [prototype-link.md](prototype-link.md) (luân phiên `?order=`, ghi chú ẩn `?facilitator=1`, bật GitHub Pages).
 - **Đóng góp vào Human–AI Decision Table:** Hiện thực hóa 4 trụ cột Expectation / Agency / Evidence / Control & Recovery trên giao diện cho cả 3 phương án (nhãn `AI đoán`, trích dẫn `Dựa vào` / `Nguồn` / `Vì sao?` có highlight, cảnh báo thiếu địa chỉ, các đường `Sửa` / `Xoá` / `Hoàn tác` / `Huỷ nhắc` / `Tạm dừng AI`), đồng thời đóng góp dữ kiện ngày 17 từ `2A202603851-notes.md` (*"tối mai gửi mail thầy bản nháp"*).
 - **Hỗ trợ đồng đội:** Thiết kế và hoàn thiện hệ thống UI di động dùng chung cho 3 option, chuẩn bị sẵn 3 link luân phiên (`ABC`, `BCA`, `CAB`) và thực hiện phỏng vấn – quay video phiên 1 với Tester `2A202603739`.
 
@@ -53,9 +53,10 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 - **Hỗ trợ đồng đội:** ………
 
 ### Nguyễn Thiên Bảo (`2A202603861`)
-- **Option phụ trách:** ………
-- **Đóng góp vào Human–AI Decision Table:** ………
-- **Hỗ trợ đồng đội:** ………
+- **Option phụ trách:** Soạn Chặng 1–3 trong [three-option-design-sheet.md](three-option-design-sheet.md): khoá Hypothesis Problem 5 thành tố từ 3 Interview Record ngày 17, thiết kế cơ chế 3 option **A / B / C** trên trục tự trị Người – AI (Comparison Contract 70/30, Distance Check), chốt data fixture `n1–n6` và kết quả AI dựng sẵn `t1–t4`; dựng bản đầu logic 3 màn hình của prototype A/B/C và `prototype-link.md` để bàn giao cho Chặng 4.
+- **Đóng góp vào Human–AI Decision Table:** Viết bảng quyết định 4 trụ cột (Expectation / Role & Agency / Evidence / Control & Recovery) cho cả 3 option: ngưỡng Act → Ask theo độ tin cậy ở Option C, danh sách **Don't Act** chung (không gửi mail, không nộp form, không nhắn tin thay người dùng), Cost of Failure từng option và mục Feedback & Data Check.
+- **Hỗ trợ đồng đội:** Soạn khung `README.md` (mục 1–3) và `TEAM.md`; đưa câu chuyện tiệm in thiếu địa chỉ từ phiếu phỏng vấn ngày 17 của mình vào data fixture (`n4` / `t3`); viết ghi chú bàn giao cho người dựng prototype; điều phối phiên test 3 với Tester `2A202603815` và hoàn thành [phiếu ghi](prototype-feedback-2A202603861.md).
+
 
 ## 5. Dữ liệu kiểm thử & Bài học
 
@@ -66,7 +67,7 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 |---|---|---|---|---|
 | 1 | Hà Lê Duy | `2A202603739` | Chọn **Option C** vì ít thao tác, giao AI từ mức Trung bình trở lên nhưng nhấn mạnh benchmark độ tin cậy phải cao để không bỏ lỡ việc quan trọng nhất; ở **A** bỏ qua gọi AI ở `n3` nên thiếu hạn/link, ở **B** thấy thủ công và bấm `Để mai duyệt tiếp`. ([Video phiên thử](https://drive.google.com/file/d/1HPnFT6YrlM6ZV0-Cb5lsDBEnn7clqHg_/view?usp=sharing)) | [prototype-feedback-2A202603851.md](prototype-feedback-2A202603851.md) |
 | 2 | Bùi Quang Hiếu | ……… | ……… | [prototype-feedback-2A202603639.md](prototype-feedback-2A202603639.md) |
-| 3 | Nguyễn Thiên Bảo | `2A202603815` | ……… | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
+| 3 | Nguyễn Thiên Bảo | `2A202603815` | Thứ tự **C → A → B**. Chọn **Option C** vì sợ quên và lười làm thủ công, chấp nhận bị nhắc thừa (*"thà nhầm còn hơn bỏ sót"*); ở **C** không mở `Vì sao?` lần nào và chọn `Đặt nhắc` cả mục workshop "chưa chắc đi", trong khi ở **B** cầm điện thoại đối chiếu giờ và duyệt – huỷ duyệt – duyệt lại mục độ tin cậy Trung bình rồi bấm `Để mai duyệt tiếp`; ở **A** không nhận ra AI nằm trong `Biến thành việc` (hỏi *"cái AI ở đâu ấy nhờ"*); coi thiếu địa chỉ tiệm in là *"search tí là ra"*. | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
 
 ### 5.2. Bảng tổng hợp 3 phiên
 Xem [group-feedback-synthesis.md](group-feedback-synthesis.md).
