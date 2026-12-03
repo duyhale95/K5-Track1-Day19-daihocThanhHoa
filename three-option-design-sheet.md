@@ -168,3 +168,85 @@ Không option nào được dựng "tệ" có chủ đích: cả ba dùng cùng 
 - Màn hình 3 (Result) dùng chung: danh sách "Việc sắp tới" với Sửa / Xoá / Hoàn tác + "＋ Thêm việc thủ công" + nút làm lại từ đầu.
 - Kết quả AI dựng sẵn lấy nguyên từ bảng **t1–t4** (giữ nguyên câu chữ giải thích và độ tin cậy) để A/B/C so sánh công bằng.
 - Các nút và nhãn cần có cho từng option đã liệt kê ở cột Control & Recovery.
+
+---
+
+## Chặng 5 — Kịch bản thử nghiệm
+
+**Mục tiêu:** Quan sát điểm nghẽn của người dùng là nhớ đúng lúc hay gom đủ thông tin, và họ muốn giữ lại quyền quyết định nào khi AI suy ra hạn hoặc đặt nhắc.
+
+### 5.1. Dẫn nhập và nhiệm vụ
+
+**Opening Script** ([Chặng 6](Task/gate6.md)):
+
+> “Chào bạn, hôm nay nhóm mình đang thử nghiệm ba phương án thiết kế giao diện tương tác Người – AI khác nhau, hoàn toàn không phải đang kiểm tra năng lực của bạn. Trong buổi này không có câu trả lời nào là đúng hay sai cả. Bạn cứ thoải mái tự do thao tác và nói to những gì mình đang suy nghĩ; mình sẽ chỉ ngồi quan sát và hạn chế tối đa việc can thiệp hay hướng dẫn để xem giao diện có tự thân giải thích được hay không nhé.”
+
+**Relevant Context Question** — hỏi trước khi mở prototype:
+
+> Gần đây, nếu có lần nào bạn gặp khó khăn khi cần làm một việc đã ghi vội vào ghi chú, ảnh chụp hoặc tin nhắn tự gửi, chuyện gì đã xảy ra trong lần đó?
+
+Nếu tester chưa từng gặp bối cảnh tương tự, vẫn cho thử để phát hiện chỗ gãy tương tác; không dùng phản hồi đó để khẳng định giá trị thị trường.
+
+**Outcome Task** — dùng cùng câu trên trang bắt đầu cho cả ba phương án, không chỉ nút:
+
+> Hôm nay là Thứ Tư 02/12, bây giờ là 21:00. Trong ngày bạn đã ghi vội vài thứ vào ứng dụng ghi chú.
+>
+> Hãy dùng ứng dụng để chắc chắn rằng những việc thật sự cần làm sẽ được nhắc đúng lúc, kèm đủ thông tin để làm.
+
+### 5.2. Timeline 20 phút / phiên
+
+| Phút | Việc cần làm |
+|---|---|
+| 0–2 | Đọc lời mở đầu, hỏi đúng một câu xác thực bối cảnh. |
+| 2–14 | Tester tự thử cả ba phương án theo thứ tự được phân công, 4 phút/phương án. Người điều phối ghi thao tác và lời nói theo từng phương án. |
+| 14–18 | Hỏi ba câu so sánh sau khi tester đã thử đủ A/B/C. |
+| 18–20 | Rà lại phiếu cá nhân: tách dữ kiện khỏi diễn giải; nếu có đề xuất thay đổi cá nhân, không coi đó là quyết định của nhóm. |
+
+### 5.3. Bảy tiêu điểm quan sát (Observation Focus)
+
+| Tiêu điểm | Cần quan sát ở prototype này |
+|---|---|
+| **First Action** | Ghi vùng tester nhìn đầu tiên nếu quan sát được và thao tác đầu tiên ở từng option: lướt ghi chú, bấm “Biến thành việc”, mở Hộp duyệt hay xem “AI đã làm gì”. |
+| **Hesitation** | Ghi chỗ tester dừng hơn 3 giây, lần bấm qua lại hoặc lời nói khi mắc ở “tối mai”, việc thiếu địa chỉ tiệm in hay mục workshop “chưa chắc đi”. |
+| **Evidence Read / Ignored** | Ghi có xem “Dựa vào” ở A, mở “Nguồn” ở B, mở “Vì sao?” ở C, hoặc dựa vào nhãn độ tin cậy trước khi chấp nhận giờ nhắc hay không. Không mặc định bỏ qua nguồn là tin AI. |
+| **Misunderstanding** | Ghi lời nói hoặc thao tác thể hiện kỳ vọng khác trạng thái thực tế: ví dụ tưởng B đã đặt nhắc dù chưa duyệt, hoặc tưởng giờ nhắc suy từ “tối mai” là giờ đã được xác nhận. |
+| **Help Needed** | Ghi số lần hỏi, câu hỏi nguyên văn và màn hình/option; chẳng hạn hỏi cách bắt đầu, hỏi công việc đã có nhắc chưa, hay hỏi địa chỉ tiệm in lấy ở đâu. |
+| **Correction / Recovery** | Khi muốn sửa giờ nhắc, bổ sung thông tin hoặc bỏ mục không phải việc, tester có tìm được “Sửa”, “Bỏ”, “Huỷ nhắc”, “Hoàn tác” hay “Đặt lại” không? Ghi đường đã thử và kết quả, kể cả khi bỏ cuộc. |
+| **Selected Option & Trade-offs** | Sau cả ba option, ghi lựa chọn và lý do: tester muốn tự làm bước nào, sẵn lòng giao AI bước nào và chấp nhận thêm công duyệt hoặc rủi ro nhắc sai ra sao. |
+
+### 5.4. Sáu quy tắc điều phối và ba câu cứu hộ
+
+Theo [Chặng 5](Task/gate5.md):
+
+1. Người dùng là người duy nhất chạm vào chuột và bàn phím: Người điều phối tuyệt đối không cầm chuột bấm hộ, không chỉ tay vào màn hình.
+2. Áp dụng cùng một nhiệm vụ (Task) cho cả ba phương án: Không đổi đề bài giữa Option A, B và C.
+3. Cấm thuyết minh hoặc giải thích biểu tượng: Để người dùng tự trải nghiệm. Nếu họ không hiểu một icon nghĩa là gì, đó là lỗi của thiết kế, không phải lỗi của người dùng.
+4. Tuyệt đối không lấp khoảng trống im lặng: Khi người dùng suy nghĩ hoặc dừng lại, hãy kiên nhẫn im lặng quan sát. Sự ngập ngừng chính là dữ liệu nghiên cứu quý giá nhất.
+5. Cấm tuyệt đối câu hỏi cả nể “Bạn có thích không?”: Câu hỏi này luôn nhận về câu trả lời khen xã giao vô nghĩa. Hãy hỏi về hành vi, sự lựa chọn và lý do đánh đổi.
+6. Kỹ thuật hỏi dội ngược: Khi người dùng quay sang hỏi: “Cái này hoạt động như thế nào hả bạn?”, người điều phối mỉm cười và hỏi lại: “Theo bạn, tính năng này nên hoạt động như thế nào là hợp lý nhất?”
+
+**Câu cứu hộ** — chỉ dùng khi tester bế tắc; ghi lại nếu đã dùng:
+
+- “Bạn cứ thoải mái nói to ra những suy nghĩ đang xuất hiện trong đầu mình nhé.” (Kích thích phương pháp Think-Aloud).
+- “Bạn dự định sẽ làm gì tiếp theo trên màn hình này?” (Khám phá ý định hành vi tiếp theo).
+- “Theo cảm nhận của bạn, hệ thống này nên phản hồi như thế nào thì bạn sẽ thấy yên tâm nhất?” (Khám phá mô hình tâm lý kỳ vọng).
+
+### 5.5. Ba câu hỏi so sánh
+
+Theo [Chặng 6](Task/gate6.md), hỏi sau khi tester đã trải nghiệm đủ ba phương án:
+
+1. “Đặt mình vào tình huống công việc thực tế này, bạn sẽ chọn sử dụng Option A, Option B hay Option C? Vì sao bạn lại đưa ra lựa chọn đó?”
+2. “Ở phương án bạn vừa chọn, bạn muốn tự tay mình làm khâu nào nhất và bạn sẵn lòng giao khoán cho AI tự động làm khâu nào?”
+3. “Điểm nào ở phương án bạn vừa chọn khiến bạn vẫn cảm thấy lấn cấn, lo lắng hoặc chưa thực sự thoải mái?”
+
+### 5.6. Phân công và thứ tự thử
+
+Theo [TEAM.md](TEAM.md) và [prototype-link.md](prototype-link.md), mỗi người mời lại đúng tester mình đã phỏng vấn ở Ngày 17.
+
+| Người điều phối | Tester Ngày 17 | Link dành cho tester | Phiếu ghi |
+|---|---|---|---|
+| Hà Lê Duy | `2A202603739` | [A → B → C](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=ABC) | [Phiếu của Duy](prototype-feedback-2A202603851.md) |
+| Bùi Quang Hiếu | …… | [B → C → A](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=BCA) | [Phiếu của Hiếu](prototype-feedback-2A202603639.md) |
+| Nguyễn Thiên Bảo | `2A202603815` | [C → A → B](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=CAB) | [Phiếu của Bảo](prototype-feedback-2A202603861.md) |
+
+**Chỉ dành cho người điều phối:** trên máy riêng, mở cùng thứ tự và thêm `&facilitator=1` vào link để xem ghi chú của từng option. Không gửi biến thể này cho tester hoặc để lộ khi chia sẻ màn hình. Đặt lại prototype trước khi bắt đầu nếu thiết bị đã dùng để thử.
