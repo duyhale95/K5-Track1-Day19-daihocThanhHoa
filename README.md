@@ -43,9 +43,9 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 ## 4. Đóng góp của từng thành viên
 
 ### Hà Lê Duy (`2A202603851`)
-- **Option phụ trách:** ………
-- **Đóng góp vào Human–AI Decision Table:** ………
-- **Hỗ trợ đồng đội:** ………
+- **Option phụ trách:** Dựng trọn bộ micro-prototype HTML/CSS/JS cho cả 3 phương án **A, B, C** ([prototype/](prototype/)) và tài liệu điều phối [prototype-link.md](prototype-link.md) (luân phiên `?order=`, ghi chú ẩn `?facilitator=1`, bật GitHub Pages).
+- **Đóng góp vào Human–AI Decision Table:** Hiện thực hóa 4 trụ cột Expectation / Agency / Evidence / Control & Recovery trên giao diện cho cả 3 phương án (nhãn `AI đoán`, trích dẫn `Dựa vào` / `Nguồn` / `Vì sao?` có highlight, cảnh báo thiếu địa chỉ, các đường `Sửa` / `Xoá` / `Hoàn tác` / `Huỷ nhắc` / `Tạm dừng AI`), đồng thời đóng góp dữ kiện ngày 17 từ `2A202603851-notes.md` (*"tối mai gửi mail thầy bản nháp"*).
+- **Hỗ trợ đồng đội:** Thiết kế và hoàn thiện hệ thống UI di động dùng chung cho 3 option, chuẩn bị sẵn 3 link luân phiên (`ABC`, `BCA`, `CAB`) và thực hiện phỏng vấn – quay video phiên 1 với Tester `2A202603739`.
 
 ### Bùi Quang Hiếu (`2A202603639`)
 - **Option phụ trách:** ………
@@ -64,7 +64,7 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 ### 5.1. Tóm tắt từng phiên test
 | Phiên | Người điều phối | Tester | Dữ kiện quan sát nổi bật | Phiếu ghi |
 |---|---|---|---|---|
-| 1 | Hà Lê Duy | `2A202603739` | ……… | [prototype-feedback-2A202603851.md](prototype-feedback-2A202603851.md) |
+| 1 | Hà Lê Duy | `2A202603739` | Chọn **Option C** vì ít thao tác, giao AI từ mức Trung bình trở lên nhưng nhấn mạnh benchmark độ tin cậy phải cao để không bỏ lỡ việc quan trọng nhất; ở **A** bỏ qua gọi AI ở `n3` nên thiếu hạn/link, ở **B** thấy thủ công và bấm `Để mai duyệt tiếp`. ([Video phiên thử](https://drive.google.com/file/d/1HPnFT6YrlM6ZV0-Cb5lsDBEnn7clqHg_/view?usp=sharing)) | [prototype-feedback-2A202603851.md](prototype-feedback-2A202603851.md) |
 | 2 | Bùi Quang Hiếu | ……… | ……… | [prototype-feedback-2A202603639.md](prototype-feedback-2A202603639.md) |
 | 3 | Nguyễn Thiên Bảo | `2A202603815` | ……… | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
 
