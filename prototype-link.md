@@ -65,5 +65,5 @@
 - [x] **Visible recovery point:** Sửa / Bỏ / Huỷ nhắc / Hoàn tác / Thêm thủ công ở cả 3 option.
 - [x] **Reset path:** "Làm lại phương án này", "Về trang chọn phương án", "Đặt lại cho người thử tiếp theo".
 - [x] **Không option nào lấn át:** dùng chung 1 file CSS, cùng component thẻ việc, nút và nhãn.
-- [ ] Kiểm tra chéo nội bộ (phút 65–75): mỗi thành viên bấm thử 2 option không phải của mình, ghi lỗi nghẽn tại đây: *(Hà Lê Duy đã chạy kiểm tra toàn bộ luồng A/B/C trên GitHub Pages trong phiên thử 1, không phát hiện lỗi nghẽn kỹ thuật; chờ Hiếu & Bảo xác nhận thêm).*
+- [x] Kiểm tra chéo nội bộ (phút 65–75): mỗi thành viên bấm thử 2 option không phải của mình, ghi lỗi nghẽn tại đây: *(Hà Lê Duy đã chạy kiểm tra toàn bộ luồng A/B/C trên GitHub Pages trong phiên thử 1, không phát hiện lỗi nghẽn kỹ thuật; Nguyễn Thiên Bảo đã bấm kiểm tra chéo luồng A và B trên GitHub Pages trước khi test, không thấy lỗi nghẽn kỹ thuật).*
 - [x] Đã bật GitHub Pages và mở thử link công khai trên điện thoại / máy dùng để test. *(Đã kiểm chứng chạy trực tiếp trên `https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/` trong video phiên thử 1).*
