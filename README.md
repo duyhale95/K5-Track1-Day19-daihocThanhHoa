@@ -56,7 +56,7 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 - **Option phụ trách:** Soạn Chặng 1–3 trong [three-option-design-sheet.md](three-option-design-sheet.md): khoá Hypothesis Problem 5 thành tố từ 3 Interview Record ngày 17, thiết kế cơ chế 3 option **A / B / C** trên trục tự trị Người – AI (Comparison Contract 70/30, Distance Check), chốt data fixture `n1–n6` và kết quả AI dựng sẵn `t1–t4`; dựng bản đầu logic 3 màn hình của prototype A/B/C và `prototype-link.md` để bàn giao cho Chặng 4.
 - **Đóng góp vào Human–AI Decision Table:** Viết bảng quyết định 4 trụ cột (Expectation / Role & Agency / Evidence / Control & Recovery) cho cả 3 option: ngưỡng Act → Ask theo độ tin cậy ở Option C, danh sách **Don't Act** chung (không gửi mail, không nộp form, không nhắn tin thay người dùng), Cost of Failure từng option và mục Feedback & Data Check.
 - **Hỗ trợ đồng đội:** Soạn khung `README.md` (mục 1–3) và `TEAM.md`; đưa câu chuyện tiệm in thiếu địa chỉ từ phiếu phỏng vấn ngày 17 của mình vào data fixture (`n4` / `t3`); viết ghi chú bàn giao cho người dựng prototype; điều phối phiên test 3 với Tester `2A202603815` và hoàn thành [phiếu ghi](prototype-feedback-2A202603861.md).
-
+- **Bài học cá nhân (Reflection):** Điều bất ngờ là người dùng chọn phương án C vốn có rất ít sự chủ động thay vì phương án A hoặc B, B tuy bị động nhưng vẫn có sự chủ động ban đầu vốn được dự đoán là an toàn và người dùng sẽ thích hơn và không bị động bằng C, từ đó em có sự nhìn nhận về việc qua phiên thử với 2A202603815 đôi khi người dùng có thể muốn phó thác hơn việc tự làm, cũng như sợ bỏ lỡ, thà thừa còn hơn thiếu. Như thà đúng nhiều nhưng hay nhầm còn tốt hơn đúng nhiều nhưng hay bỏ sót.
 
 ## 5. Dữ liệu kiểm thử & Bài học
 
@@ -67,7 +67,7 @@ Nhóm đã ghi nhận ba phiên thử A/B/C. Thứ tự thực tế có thể kh
 |---|---|---|---|---|
 | 1 | Hà Lê Duy | `2A202603739` | Chọn **Option C** vì ít thao tác, giao AI từ mức Trung bình trở lên nhưng nhấn mạnh benchmark độ tin cậy phải cao để không bỏ lỡ việc quan trọng nhất; ở **A** bỏ qua gọi AI ở `n3` nên thiếu hạn/link, ở **B** thấy thủ công và bấm `Để mai duyệt tiếp`. ([Video phiên thử](https://drive.google.com/file/d/1HPnFT6YrlM6ZV0-Cb5lsDBEnn7clqHg_/view?usp=sharing)) | [prototype-feedback-2A202603851.md](prototype-feedback-2A202603851.md) |
 | 2 | Bùi Quang Hiếu | `2A202603370` | Video ghi thứ tự **B → A → C**: tester duyệt việc tiệm in khi còn thiếu địa chỉ ở B và dùng **Huỷ tất cả nhắc AI vừa đặt** ở C. Tester chọn **C** vì giảm thao tác, nhưng muốn đánh dấu rõ mục chưa chắc chắn để tự kiểm tra (phản hồi từ lượt thực hiện lại). | [prototype-feedback-2A202603639.md](prototype-feedback-2A202603639.md) |
-| 3 | Nguyễn Thiên Bảo | `2A202603815` | Thứ tự **C → A → B**. Chọn **Option C** vì sợ quên và lười làm thủ công, chấp nhận bị nhắc thừa (*"thà nhầm còn hơn bỏ sót"*); ở **C** không mở `Vì sao?` lần nào và chọn `Đặt nhắc` cả mục workshop "chưa chắc đi", trong khi ở **B** cầm điện thoại đối chiếu giờ và duyệt – huỷ duyệt – duyệt lại mục độ tin cậy Trung bình rồi bấm `Để mai duyệt tiếp`; ở **A** không nhận ra AI nằm trong `Biến thành việc` (hỏi *"cái AI ở đâu ấy nhờ"*); coi thiếu địa chỉ tiệm in là *"search tí là ra"*. | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
+| 3 | Nguyễn Thiên Bảo | `2A202603815` | Thứ tự **C → A → B**. Chọn **Option C** vì sợ quên và lười làm thủ công, chấp nhận bị nhắc thừa (*"thà nhầm còn hơn bỏ sót"*); ở **C** không mở `Vì sao?` lần nào và chọn `Đặt nhắc` cả mục workshop "chưa chắc đi", trong khi ở **B** cầm điện thoại đối chiếu giờ và duyệt – huỷ duyệt – duyệt lại mục độ tin cậy Trung bình rồi bấm `Để mai duyệt tiếp`; ở **A** không nhận ra AI nằm trong `Biến thành việc` (hỏi *"cái AI ở đâu ấy nhờ"*); coi thiếu địa chỉ tiệm in là *"search tí là ra"* *(ghi nhận theo lời kể lại của tester, không có bản ghi âm từng chữ)*. | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
 
 ### 5.2. Bảng tổng hợp 3 phiên
 Xem [group-feedback-synthesis.md](group-feedback-synthesis.md).
@@ -82,4 +82,7 @@ Chưa biết cảnh báo mới có giúp người dùng phát hiện và sửa g
 
 **Hiếu** dùng trợ lý AI trong OpenCode để soạn kịch bản và phiếu thử, rà video, tổng hợp ba phiên và cập nhật giao diện C. Hiếu trực tiếp điều phối, cung cấp transcript lượt thử lại và xác nhận tester chọn C; nhóm thống nhất hướng C. Bản nộp tách lời dẫn demo khỏi dữ liệu phỏng vấn và không suy ra kết quả kiểm thử cho giao diện mới.
 
-**Duy và Bảo:** Chờ mỗi thành viên tự bổ sung việc sử dụng AI thực tế vào [ai-support-log.md](ai-support-log.md).
+**Bảo** dùng Claude Code để soạn nháp Chặng 1–3 (giả thuyết, 3 option, Decision Table, dữ liệu mẫu) và dựng bản đầu logic 3 màn hình cùng `prototype-link.md` để bàn giao cho Duy hoàn thiện giao diện trên GitHub Pages. Bảo tự chọn phạm vi từng chặng, cung cấp dữ liệu mẫu từ phiếu ngày 17, đối chiếu trích dẫn với Interview Record ngày 17, giữ Insight Summary ở mức "tạm thời", và tách rõ phần dựng lại hoàn chỉnh của prototype thuộc về Duy.
+
+**Duy:** Chờ bổ sung việc sử dụng AI thực tế vào [ai-support-log.md](ai-support-log.md).
+**Duy ** Chờ mỗi thành viên tự bổ sung việc sử dụng AI thực tế vào [ai-support-log.md](ai-support-log.md).
