@@ -246,7 +246,7 @@ Theo [TEAM.md](TEAM.md) và [prototype-link.md](prototype-link.md), mỗi ngư�
 | Người điều phối | Tester Ngày 17 | Link dành cho tester | Phiếu ghi |
 |---|---|---|---|
 | Hà Lê Duy | `2A202603739` | [A → B → C](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=ABC) | [Phiếu của Duy](prototype-feedback-2A202603851.md) |
-| Bùi Quang Hiếu | …… | [B → C → A](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=BCA) | [Phiếu của Hiếu](prototype-feedback-2A202603639.md) |
+| Bùi Quang Hiếu | `2A202603370` | [B → C → A](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=BCA) | [Phiếu của Hiếu](prototype-feedback-2A202603639.md) |
 | Nguyễn Thiên Bảo | `2A202603815` | [C → A → B](https://duyhale95.github.io/K5-Track1-Day19-daihocThanhHoa/prototype/?order=CAB) | [Phiếu của Bảo](prototype-feedback-2A202603861.md) |
 
 **Chỉ dành cho người điều phối:** trên máy riêng, mở cùng thứ tự và thêm `&facilitator=1` vào link để xem ghi chú của từng option. Không gửi biến thể này cho tester hoặc để lộ khi chia sẻ màn hình. Đặt lại prototype trước khi bắt đầu nếu thiết bị đã dùng để thử.

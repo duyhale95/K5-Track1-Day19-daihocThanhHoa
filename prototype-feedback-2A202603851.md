@@ -55,8 +55,8 @@
    - Tester **tin mặc định** vào các mục AI đã trích sẵn (không mở `Nguồn`/`Vì sao?`, bỏ qua cảnh báo thiếu địa chỉ ở `t3` và hạn đoán ở `t1`), nhưng bản thân vẫn ý thức rủi ro cốt lõi là **sợ bỏ sót việc quan trọng nhất**. Vì thế nếu Option C tự đặt nhắc mà chất lượng nhận diện/benchmark chưa đủ cao (hoặc bỏ sót/đoán sai ở mức Trung bình), sự cố sẽ khó bị phát hiện kịp thời.
    - Trong lúc thử B (`02:18`), câu hỏi của người điều phối (*"chưa tự động anh thấy rất phiền đúng không?"*) có phần dẫn dắt cảm xúc, nhưng nhận xét tự nhiên trước đó của tester ở `02:13` (*"thủ công thấy hơi ấy nha"*) cũng đã phản ánh sự ngần ngại với việc phải bấm duyệt từng mục.
 3. **Decided — Next Change** — Quyết định cho vòng sau *(chỉ điền chính thức sau khi nhóm tổng hợp cả 3 phiên)*:
-   - *(Chưa chốt — chờ đối chiếu thêm với phiên của Hiếu và Bảo; tín hiệu gợi ý từ phiên 1: nếu đi theo hướng gần Option C, cần cân nhắc chỉ tự đặt nhắc với độ tin cậy **Cao** đầy đủ thông tin, còn mục **Trung bình** nhưng thiếu dữ liệu như `t3` hoặc đoán hạn như `t1` cần cơ chế làm nổi bật/nhắc bổ sung thay vì chỉ một badge vàng dễ bị lướt qua.)*
+   - **Quyết định chung:** Giữ C và hiển thị lý do cần kiểm tra ngay dưới giờ nhắc, chưa đổi ngưỡng tự đặt nhắc. Xem [tổng hợp ba phiên](group-feedback-synthesis.md#3-next-change).
 4. **Still Unproven** — Điều chưa đủ dữ kiện để khẳng định sau phiên này:
    - Chưa kiểm chứng được phản ứng thực tế của tester khi **AI thực sự bỏ sót một việc quan trọng hoặc đặt nhắc sai giờ** (vì trong buổi thử tester chưa nhận ra hạn `AI đoán` ở `t1` và bỏ qua cảnh báo thiếu địa chỉ ở `t3`).
    - Chưa có phần hỏi bối cảnh thực tế gần đây ở đầu video (video bắt đầu thẳng từ phần đọc nhiệm vụ).
-   - Cần đối chiếu thêm kết quả của Tester 2 (`order=BCA`) và Tester 3 (`order=CAB`) để loại trừ thiên lệch thứ tự khi C luôn được thử cuối cùng.
+   - Chưa tách được ảnh hưởng của thứ tự thử; C được thử cuối ở phiên này.

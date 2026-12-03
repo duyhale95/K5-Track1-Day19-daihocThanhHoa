@@ -88,14 +88,20 @@ function sourcesBlock(it, label = "Nguồn") {
   return `<div class="src"><button class="link" data-act="toggleSrc" data-id="${it.id}">${open ? "▾" : "▸"} ${label}</button> <span class="muted">${chips}</span>${body}</div>`;
 }
 
-function itemBody(it) {
-  const missing = it.missing && !it.info ? `<div class="warn">⚠️ ${esc(it.missing)}</div>` : "";
+function itemBody(it, showReviewReasons = false) {
+  const missing = it.missing && !it.info;
+  const dueReason = showReviewReasons && it.dueReason && it.due === draftById(it.id)?.due;
+  const reviewReasons = [
+    dueReason ? `Cần kiểm tra hạn: ${it.dueReason}` : "",
+    showReviewReasons && missing ? `Cần bổ sung: ${it.missing}` : "",
+  ].filter(Boolean);
   return `
     <div class="ititle">${esc(it.title)}</div>
     <div class="row"><span>⏰ Hạn</span><b>${esc(it.due || "—")}</b></div>
     <div class="row"><span>🔔 Nhắc lúc</span><b>${esc(it.remind || "—")}</b></div>
+    ${reviewReasons.map((reason) => `<p class="warn">${esc(reason)}</p>`).join("")}
     <div class="row"><span>📎 Thông tin kèm</span><b>${esc(it.info || "—")}</b></div>
-    ${missing}
+    ${missing && !showReviewReasons ? `<div class="warn">⚠️ ${esc(it.missing)}</div>` : ""}
     ${it.conf ? `<div class="ai-why">${confBadge(it.conf)} <span>${esc(it.note || "")}</span></div>` : ""}
   `;
 }
@@ -208,7 +214,7 @@ function feedScreen() {
       head = `<div class="tag">Đã bỏ qua — sẽ không nhắc</div>`;
       ctl = `<button class="btn sm ghost" data-act="reAsk" data-id="${it.id}">Hỏi lại</button>`;
     }
-    return `<div class="card ${it.status}">${head}${itemBody(it)}${sourcesBlock(it, "Vì sao?")}<div class="ctl">${ctl}</div></div>`;
+    return `<div class="card ${it.status}">${head}${itemBody(it, true)}${sourcesBlock(it, "Vì sao?")}<div class="ctl">${ctl}</div></div>`;
   }).join("");
   const anyAuto = S.items.some((i) => i.status === "auto" || i.status === "approved");
   return `

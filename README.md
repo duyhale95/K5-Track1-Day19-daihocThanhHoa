@@ -48,9 +48,9 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 - **Hỗ trợ đồng đội:** Thiết kế và hoàn thiện hệ thống UI di động dùng chung cho 3 option, chuẩn bị sẵn 3 link luân phiên (`ABC`, `BCA`, `CAB`) và thực hiện phỏng vấn – quay video phiên 1 với Tester `2A202603739`.
 
 ### Bùi Quang Hiếu (`2A202603639`)
-- **Option phụ trách:** ………
-- **Đóng góp vào Human–AI Decision Table:** ………
-- **Hỗ trợ đồng đội:** ………
+- **Phần phụ trách:** Soạn kịch bản kiểm thử cho cả A/B/C ở Chặng 5; triển khai thay đổi đã chốt ở C sau kiểm thử.
+- **Đóng góp vào Human–AI Decision Table:** Đưa tình huống ngày 17 về ghi chú thiếu link form vào bộ dữ liệu chung (`n2`, `n3`, `t2`), làm ví dụ cho trụ cột Evidence khi AI ghép thông tin từ hai nguồn. Sau kiểm thử, đưa lý do cần kiểm tra lên thẻ nhắc ở C; giữ nguyên quyền sửa, huỷ và quy tắc AI tự đặt nhắc.
+- **Hỗ trợ đồng đội:** Chuẩn bị ba phiếu ghi độc lập, điều phối phiên thử với `2A202603370` và tổng hợp ba phiên để ghi lại Next Change của nhóm.
 
 ### Nguyễn Thiên Bảo (`2A202603861`)
 - **Option phụ trách:** Soạn Chặng 1–3 trong [three-option-design-sheet.md](three-option-design-sheet.md): khoá Hypothesis Problem 5 thành tố từ 3 Interview Record ngày 17, thiết kế cơ chế 3 option **A / B / C** trên trục tự trị Người – AI (Comparison Contract 70/30, Distance Check), chốt data fixture `n1–n6` và kết quả AI dựng sẵn `t1–t4`; dựng bản đầu logic 3 màn hình của prototype A/B/C và `prototype-link.md` để bàn giao cho Chặng 4.
@@ -60,24 +60,26 @@ Ba option dùng chung người dùng, tình huống (21:00 tối Thứ Tư, 6 gh
 
 ## 5. Dữ liệu kiểm thử & Bài học
 
-*(Điền sau Chặng 5–6.)*
+Nhóm đã ghi nhận ba phiên thử A/B/C. Thứ tự thực tế có thể khác lịch phân công; xem từng phiếu để biết thứ tự, hành vi và giới hạn dữ liệu.
 
 ### 5.1. Tóm tắt từng phiên test
 | Phiên | Người điều phối | Tester | Dữ kiện quan sát nổi bật | Phiếu ghi |
 |---|---|---|---|---|
 | 1 | Hà Lê Duy | `2A202603739` | Chọn **Option C** vì ít thao tác, giao AI từ mức Trung bình trở lên nhưng nhấn mạnh benchmark độ tin cậy phải cao để không bỏ lỡ việc quan trọng nhất; ở **A** bỏ qua gọi AI ở `n3` nên thiếu hạn/link, ở **B** thấy thủ công và bấm `Để mai duyệt tiếp`. ([Video phiên thử](https://drive.google.com/file/d/1HPnFT6YrlM6ZV0-Cb5lsDBEnn7clqHg_/view?usp=sharing)) | [prototype-feedback-2A202603851.md](prototype-feedback-2A202603851.md) |
-| 2 | Bùi Quang Hiếu | ……… | ……… | [prototype-feedback-2A202603639.md](prototype-feedback-2A202603639.md) |
+| 2 | Bùi Quang Hiếu | `2A202603370` | Video ghi thứ tự **B → A → C**: tester duyệt việc tiệm in khi còn thiếu địa chỉ ở B và dùng **Huỷ tất cả nhắc AI vừa đặt** ở C. Tester chọn **C** vì giảm thao tác, nhưng muốn đánh dấu rõ mục chưa chắc chắn để tự kiểm tra (phản hồi từ lượt thực hiện lại). | [prototype-feedback-2A202603639.md](prototype-feedback-2A202603639.md) |
 | 3 | Nguyễn Thiên Bảo | `2A202603815` | Thứ tự **C → A → B**. Chọn **Option C** vì sợ quên và lười làm thủ công, chấp nhận bị nhắc thừa (*"thà nhầm còn hơn bỏ sót"*); ở **C** không mở `Vì sao?` lần nào và chọn `Đặt nhắc` cả mục workshop "chưa chắc đi", trong khi ở **B** cầm điện thoại đối chiếu giờ và duyệt – huỷ duyệt – duyệt lại mục độ tin cậy Trung bình rồi bấm `Để mai duyệt tiếp`; ở **A** không nhận ra AI nằm trong `Biến thành việc` (hỏi *"cái AI ở đâu ấy nhờ"*); coi thiếu địa chỉ tiệm in là *"search tí là ra"*. | [prototype-feedback-2A202603861.md](prototype-feedback-2A202603861.md) |
 
 ### 5.2. Bảng tổng hợp 3 phiên
 Xem [group-feedback-synthesis.md](group-feedback-synthesis.md).
 
 ### 5.3. Next Change
-………
+Nhóm tiếp tục với **C — AI tự đặt nhắc, người giám sát**. Thay đổi duy nhất cho vòng sau: hiển thị **lý do cần kiểm tra** ngay dưới giờ nhắc trong danh sách “AI đã làm gì” khi hạn do AI suy ra hoặc thông tin còn thiếu. Ví dụ: “Cần kiểm tra hạn: AI suy ra từ ‘tối mai’”. Giữ nguyên quy tắc tự đặt nhắc và các nút sửa/huỷ. Hai tester không mở “Vì sao?” ở C, còn tester của Hiếu muốn mục chưa chắc chắn được đánh dấu rõ.
 
 ### 5.4. Still Unproven
-………
+Chưa biết cảnh báo mới có giúp người dùng phát hiện và sửa giờ nhắc sai trước khi quá muộn, hay họ có còn chấp nhận nhắc thừa sau nhiều ngày. Ba phiên trên prototype cũng chưa đủ để kết luận điểm nghẽn chính là nhớ đúng lúc hay gom đủ thông tin.
 
 ## 6. AI Support Log
 
-*(Điền sau.)* Xem [ai-support-log.md](ai-support-log.md).
+**Hiếu** dùng trợ lý AI trong OpenCode để soạn kịch bản và phiếu thử, rà video, tổng hợp ba phiên và cập nhật giao diện C. Hiếu trực tiếp điều phối, cung cấp transcript lượt thử lại và xác nhận tester chọn C; nhóm thống nhất hướng C. Bản nộp tách lời dẫn demo khỏi dữ liệu phỏng vấn và không suy ra kết quả kiểm thử cho giao diện mới.
+
+**Duy và Bảo:** Chờ mỗi thành viên tự bổ sung việc sử dụng AI thực tế vào [ai-support-log.md](ai-support-log.md).

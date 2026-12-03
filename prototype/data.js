@@ -27,6 +27,7 @@ const DRAFTS = [
   { id: "t1", order: 1,
     title: "Gửi mail bản nháp cho thầy",
     due: "Thứ Năm 03/12 · trước 24:00 (AI đoán)",
+    dueReason: "AI suy ra từ “tối mai”",
     remind: "Thứ Năm 03/12 · 19:00",
     info: "",
     conf: "Trung bình",
